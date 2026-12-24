@@ -1,3 +1,5 @@
 print("merhaba arjin abi!")
 isim=input("adın ne? ")
-print("hosgeldin",isim)
+soyisim=input("soyadın ne? ")
+nerelisin=input("nerelisin? ")
+print("hosgeldin",isim,soyisim,"memleketin",nerelisin)
